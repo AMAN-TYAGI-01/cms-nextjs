@@ -1,0 +1,40 @@
+{
+  "Student": [
+    {
+      "name": "abc",
+      "email": "abc@gmail.com",
+      "id": "cd78"
+    },
+    {
+      "id": "3919",
+      "name": "aman",
+      "email": "example@gmail.com",
+      "contact": "555",
+      "subject": "math"
+    },
+    {
+      "id": "3a1e",
+      "name": "aman",
+      "email": "example@gmail.com",
+      "contact": "555",
+      "subject": "math"
+    },
+    {
+      "id": "af19",
+      "name": "aa",
+      "email": "aman@12",
+      "contact": "5",
+      "subject": "hindi"
+    },
+    {
+      "id": "e191",
+      "name": "cc",
+      "email": "cc@gmail.com",
+      "contact": "453095",
+      "subject": "english"
+    },
+    {
+      "id": "663d"
+    }
+  ]
+}
